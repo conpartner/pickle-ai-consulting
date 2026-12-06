@@ -249,6 +249,36 @@
     padding: 36px 24px;
     text-align: center;
   }
+  .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 26px;
+    font-weight: 700;
+  }
+  .contact-links .cl-item {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .contact-links .cl-label {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .contact-links a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 17px;
+    border-bottom: 2px solid rgba(232, 93, 34, 0.35);
+    padding-bottom: 1px;
+    word-break: break-all;
+  }
+  .contact-links a:hover,
+  .contact-links a:focus-visible {
+    border-bottom-color: var(--accent);
+  }
   footer {
     text-align: center;
     padding: 32px 20px;
@@ -386,7 +416,11 @@
     <div class="contact-box">
       <h2 style="margin-top:0; color:var(--navy);" data-i18n="cta.title">우리 가게 AI 조직도, 지금 시작해 보세요</h2>
       <p style="color:var(--muted); max-width:520px; margin:0 auto 20px;" data-i18n="cta.p">1:1 세팅 및 소규모 워크숍 문의를 남겨 주시면 업종에 맞는 조직도 초안을 함께 잡아 드립니다.</p>
-      <p style="font-weight:700; color:var(--accent); margin:0;" data-i18n="cta.line">문의처: (카카오톡 채널 또는 연락처를 여기에 입력해 주세요)</p>
+      <p style="font-weight:700; color:var(--navy); margin:0 0 10px;" data-i18n="cta.line">문의처</p>
+      <div class="contact-links" data-i18n="cta.contact">
+        <span class="cl-item"><span class="cl-label">전화</span><a href="tel:+821033543538">010-3354-3538</a></span>
+        <span class="cl-item"><span class="cl-label">이메일</span><a href="mailto:jinhonet@gmail.com">jinhonet@gmail.com</a></span>
+      </div>
     </div>
   </section>
 </main>
@@ -452,7 +486,8 @@
       "faq.a2": "1:1 맞춤 상담 또는 소규모 워크숍 기준 약 1~2시간이면 우리 가게 조직도와 핵심 루틴 세팅을 마칠 수 있습니다.",
       "cta.title": "우리 가게 AI 조직도, 지금 시작해 보세요",
       "cta.p": "1:1 세팅 및 소규모 워크숍 문의를 남겨 주시면 업종에 맞는 조직도 초안을 함께 잡아 드립니다.",
-      "cta.line": "문의처: (카카오톡 채널 또는 연락처를 여기에 입력해 주세요)",
+      "cta.line": "문의처",
+      "cta.contact": "<span class=\"cl-item\"><span class=\"cl-label\">전화</span><a href=\"tel:+821033543538\">010-3354-3538</a></span><span class=\"cl-item\"><span class=\"cl-label\">이메일</span><a href=\"mailto:jinhonet@gmail.com\">jinhonet@gmail.com</a></span>",
       "foot.copy": "© 2026 피클 스튜디오 · 피클 AI 컨설팅 —"
     },
     en: {
@@ -507,7 +542,8 @@
       "faq.a2": "About one to two hours in a one-on-one session or a small workshop is enough to set up your org chart and core routines.",
       "cta.title": "Start building your AI org chart today",
       "cta.p": "Tell us about one-on-one setup or a small workshop, and we will draft an org chart tailored to your industry with you.",
-      "cta.line": "Contact: (add your KakaoTalk channel or phone number here)",
+      "cta.line": "Contact",
+      "cta.contact": "<span class=\"cl-item\"><span class=\"cl-label\">Phone</span><a href=\"tel:+821033543538\">+82-10-3354-3538</a></span><span class=\"cl-item\"><span class=\"cl-label\">Email</span><a href=\"mailto:jinhonet@gmail.com\">jinhonet@gmail.com</a></span>",
       "foot.copy": "© 2026 Pickle Studio · Pickle AI Consulting —"
     },
     ja: {
@@ -562,7 +598,8 @@
       "faq.a2": "1対1の個別相談または少人数ワークショップで、約1〜2時間あればお店の組織図と主要なルーティンの構築を終えられます。",
       "cta.title": "お店の AI 組織図を、今日から始めましょう",
       "cta.p": "1対1の構築や少人数ワークショップのご相談をお寄せいただければ、業種に合わせた組織図の草案を一緒につくります。",
-      "cta.line": "お問い合わせ：（KakaoTalkチャンネルまたは連絡先をここに入力してください）",
+      "cta.line": "お問い合わせ",
+      "cta.contact": "<span class=\"cl-item\"><span class=\"cl-label\">電話</span><a href=\"tel:+821033543538\">+82-10-3354-3538</a></span><span class=\"cl-item\"><span class=\"cl-label\">メール</span><a href=\"mailto:jinhonet@gmail.com\">jinhonet@gmail.com</a></span>",
       "foot.copy": "© 2026 ピクルスタジオ · ピクル AIコンサルティング —"
     },
     zh: {
@@ -617,7 +654,8 @@
       "faq.a2": "通过一对一咨询或小规模工作坊，一般 1～2 小时就能完成贵店的架构图与核心日常流程搭建。",
       "cta.title": "现在就开始搭建您的 AI 组织架构",
       "cta.p": "留下您对一对一搭建或小规模工作坊的咨询，我们会结合您的行业，与您一起拟出组织架构草案。",
-      "cta.line": "联系方式：（请在此填写 KakaoTalk 频道或联系电话）",
+      "cta.line": "联系方式",
+      "cta.contact": "<span class=\"cl-item\"><span class=\"cl-label\">电话</span><a href=\"tel:+821033543538\">+82-10-3354-3538</a></span><span class=\"cl-item\"><span class=\"cl-label\">邮箱</span><a href=\"mailto:jinhonet@gmail.com\">jinhonet@gmail.com</a></span>",
       "foot.copy": "© 2026 Pickle Studio · Pickle AI 咨询 —"
     }
   };
