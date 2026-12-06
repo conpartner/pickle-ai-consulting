@@ -60,8 +60,38 @@
     padding: 0 20px;
   }
   .hero {
-    padding: 64px 0 48px;
+    padding: 56px 0 48px;
     text-align: center;
+  }
+  .hero .slogan {
+    display: inline-block;
+    position: relative;
+    margin: 0 0 22px;
+    padding: 0 34px;
+    font-family: "Noto Serif KR", Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    color: var(--navy);
+  }
+  .hero .slogan::before,
+  .hero .slogan::after {
+    content: "";
+    position: absolute;
+    top: 52%;
+    width: 22px;
+    height: 1px;
+    background: rgba(28, 45, 70, 0.3);
+  }
+  .hero .slogan::before { left: 0; }
+  .hero .slogan::after { right: 0; }
+  .hero .lead {
+    margin: 0 auto 12px;
+    max-width: 680px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -0.01em;
   }
   .pill {
     display: inline-block;
@@ -188,8 +218,10 @@
 
 <main class="container">
   <section class="hero">
+    <p class="slogan">Think and imagine.</p>
     <span class="pill">1인 기업 · 소상공인 맞춤형 AI 비서 세팅</span>
     <h1>혼자 일하는 사장님도<br>3개 본부 11개 팀을 거느릴 수 있습니다</h1>
+    <p class="lead">대표님은 생각하고 상상만 하세요 — 실행과 관리는 AI 조직이 움직입니다</p>
     <p>AI를 막연하게 배우는 대신, 우리 가게에 맞는 <strong>가상 조직도</strong>와 <strong>팀별 목표·업무 분장</strong>부터 함께 세팅해 바로 일하게 만듭니다.</p>
     <a class="btn-primary" href="#contact">1단계 조직도 컨설팅 신청하기</a>
   </section>
@@ -277,7 +309,7 @@
 </main>
 
 <footer>
-  © 2026 피클 스튜디오 · 피클 AI 컨설팅
+  © 2026 피클 스튜디오 · 피클 AI 컨설팅 — <em style="font-style:normal; letter-spacing:0.12em; color:var(--navy);">Think and imagine.</em>
 </footer>
 </body>
 </html>
