@@ -624,6 +624,7 @@
 
   var DEFAULT_LANG = "ko";
   var SUPPORTED = ["ko", "en", "ja", "zh"];
+  var HTML_LANG = { ko: "ko", en: "en", ja: "ja", zh: "zh-CN" };
   var STORAGE_KEY = "pickle-lang";
   var root = document.documentElement;
   var buttons = document.querySelectorAll("[data-lang-btn]");
@@ -669,7 +670,7 @@
   function apply(lang) {
     var dict = I18N[lang] || I18N[DEFAULT_LANG];
 
-    root.setAttribute("lang", lang);
+    root.setAttribute("lang", HTML_LANG[lang] || lang);
 
     for (var i = 0; i < nodes.length; i++) {
       var key = nodes[i].getAttribute("data-i18n");
